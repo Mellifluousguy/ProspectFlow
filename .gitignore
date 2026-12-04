@@ -1,0 +1,36 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Python cache & compiled bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Environment variables & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Scraped lead outputs, CRM database & deduplication state (never commit real/scraped data)
+leads/
+Cafe Owners/
+leads_output.csv
+*.csv
+*.db
+*.sqlite
+*.sqlite3
+seen_companies.json
+*.log
+
+# Playwright browser cache (if installed locally)
+.playwright/
+
+# OS & editor files
+.DS_Store
+*.swp
+.vscode/
+.idea/
